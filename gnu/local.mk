@@ -748,6 +748,7 @@ GNU_SYSTEM_MODULES =				\
   %D%/services/dict.scm				\
   %D%/services/dns.scm				\
   %D%/services/docker.scm			\
+  %D%/services/ebusd.scm			\
   %D%/services/authentication.scm		\
   %D%/services/file-sharing.scm			\
   %D%/services/games.scm			\
@@ -855,6 +856,7 @@ GNU_SYSTEM_MODULES =				\
   %D%/tests/dns.scm				\
   %D%/tests/dict.scm				\
   %D%/tests/docker.scm				\
+  %D%/tests/ebusd.scm				\
   %D%/tests/emacs.scm				\
   %D%/tests/file-sharing.scm			\
   %D%/tests/foreign.scm				\
@@ -1979,6 +1981,7 @@ dist_patch_DATA =						\
   %D%/packages/patches/openssh-trust-guix-store-directory.patch	\
   %D%/packages/patches/openresolv-restartcmd-guix.patch	\
   %D%/packages/patches/openrgb-unbundle-hueplusplus.patch	\
+  %D%/packages/patches/openscad-fix-path-in-expected-test-results-to-acommodate-diff.patch \
   %D%/packages/patches/opensles-add-license-file.patch			\
   %D%/packages/patches/openssl-1.1-c-rehash-in.patch		\
   %D%/packages/patches/openssl-3.0-c-rehash-in.patch		\
